@@ -1,0 +1,36 @@
+{
+  "name": "react-counter-wc",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/react-counter-wc.umd.cjs",
+  "module": "dist/react-counter-wc.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/react-counter-wc.js",
+      "require": "./dist/react-counter-wc.umd.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "prop-types": "^15.8.1",
+    "react-to-webcomponent": "^1.7.2",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
